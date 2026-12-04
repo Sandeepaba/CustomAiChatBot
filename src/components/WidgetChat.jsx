@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-const API_BASE = '/api';
+const API_BASE = import.meta.env.VITE_API_URL || '/api';
 
 export default function WidgetChat() {
   const [visitorId, setVisitorId] = useState(localStorage.getItem('varta_visitor_id') || '');
